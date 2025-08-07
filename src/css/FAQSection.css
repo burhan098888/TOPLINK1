@@ -1,0 +1,131 @@
+/* Container Utama FAQ dan Konsultasi */
+.faq-section {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+/* Wrapper untuk membatasi lebar konten */
+.faq-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Judul Utama */
+.faq-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #6a00ff;
+}
+
+/* Kotak FAQ */
+.faq-item {
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.faq-item:hover {
+    background: #f1f1f1;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.faq-item.active {
+    background: #f8f8f8;
+}
+
+.faq-question {
+    padding: 20px 25px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.faq-question h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    color: #333;
+    flex: 1;
+    padding-right: 20px;
+    line-height: 1.4;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #6a00ff;
+    transition: transform 0.3s ease;
+    min-width: 30px;
+    text-align: center;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    background: #f8f8f8;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 200px;
+    padding: 0 25px 25px 25px;
+}
+
+.faq-answer p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    padding-top: 15px;
+}
+
+/* Bagian Konsultasi */
+.consultation-section {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.consultation-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #6a00ff;
+    margin-bottom: 2rem;
+}
+
+.consultation-btn {
+    background-color: #6a00ff;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.consultation-btn:hover {
+    background-color: #5500cc;
+    transform: translateY(-2px);
+}

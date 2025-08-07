@@ -1,0 +1,83 @@
+/* src/components/FeatureCards.module.css */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* Pastikan semua kartu sejajar */
+  flex-wrap: nowrap !important; /* Memaksa tidak membungkus */
+  gap: 30px !important;
+  padding: 50px 20px !important;
+  background-color: #f7f9fc;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  overflow-x: auto !important; /* Memungkinkan scroll horizontal */
+  -webkit-overflow-scrolling: touch !important; /* Smooth scrolling pada perangkat mobile */
+  width: 100% !important;
+  min-height: 300px; /* Minimal tinggi untuk visibilitas */
+  box-sizing: border-box; /* Pastikan padding tidak menambah lebar */
+}
+
+.card {
+  background-color: #ffffff !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  padding: 20px !important; /* Kurangi padding untuk ruang lebih */
+  width: 220px !important; /* Lebar sedikit lebih besar untuk konten */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-shrink: 0 !important; /* Mencegah kartu menyusut */
+  box-sizing: border-box !important; /* Pastikan padding tidak menambah lebar */
+}
+
+.card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+.title {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  color: #6a1b9a !important;
+  margin-bottom: 10px !important;
+  text-align: center !important;
+  word-break: break-word; /* Pastikan teks tidak meluber */
+}
+
+.description {
+  font-size: 0.95rem !important;
+  line-height: 1.5 !important;
+  color: #333333 !important;
+  text-align: center !important;
+  max-height: 120px !important;
+  overflow: hidden !important;
+  word-break: break-word; /* Pastikan teks tidak meluber */
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .container {
+    padding: 40px 10px !important;
+  }
+  .card {
+    width: 200px !important; /* Kurangi lebar pada layar menengah */
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-wrap: wrap !important; /* Izinkan pembungkus pada layar kecil */
+    overflow-x: hidden !important; /* Hilangkan scroll horizontal */
+    align-items: stretch !important; /* Membuat kartu memanjang ke bawah */
+  }
+  .card {
+    width: 100% !important; /* Kartu penuh lebar */
+    max-width: 100% !important;
+    margin-bottom: 20px !important; /* Jarak antar kartu vertikal */
+  }
+  .card:last-child {
+    margin-bottom: 0 !important; /* Hapus margin pada kartu terakhir */
+  }
+}

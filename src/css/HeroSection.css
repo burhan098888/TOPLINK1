@@ -1,0 +1,117 @@
+/* HERO SECTION GLOBAL */
+.hero-section {
+  /*
+    * GRADIENT DIUBAH: Gradien biru diganti dengan gradien ungu.
+    * Gradien ini bergerak dari ungu tua ke ungu TopLink (#C200C5).
+  */
+  background: linear-gradient(135deg, #5F0061 0%, #C200C5 100%);
+  color: white;
+  padding: 60px 0 0;
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: fadeInUp 1s ease-out;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section .btn-primary {
+  /*
+    * TOMBOL DIUBAH: Warna background diatur ke ungu TopLink.
+    * Box-shadow diubah agar sesuai dengan warna ungu.
+  */
+  background-color: #C200C5; 
+  color: white; /* Pastikan teks tombol berwarna putih */
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(194, 0, 197, 0.3); /* Disesuaikan dengan warna ungu */
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  margin-top: 1.5rem;
+}
+
+.hero-section .btn-primary:hover {
+  transform: translateY(-3px);
+  /*
+    * TOMBOL HOVER DIUBAH: Box-shadow diubah agar sesuai dengan warna ungu.
+  */
+  box-shadow: 0 12px 35px rgba(194, 0, 197, 0.4); 
+}
+
+/* Gambar badge di bawah tombol */
+.hero-badge {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+  margin: 2.5rem auto 0;
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,0.25));
+}
+/* ANIMATION */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 991.98px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .hero-section {
+    padding: 120px 0 80px 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  .btn-primary {
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+  }
+  .hero-badge {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-badge {
+    max-width: 340px;
+  }
+}

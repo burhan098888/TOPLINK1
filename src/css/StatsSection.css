@@ -1,0 +1,85 @@
+/* 1. Section tanpa jarak bawah */
+.stats-section {
+  padding: 40px 0 10px; /* Kurangi padding bawah */
+  background: #ffffff;
+}
+
+.stats-section .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Jarak antar kartu */
+}
+
+/* 2. Card compact */
+.stat-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Mulai dari kiri untuk ikon dan teks */
+  flex-direction: row; /* Ikon dan teks berdampingan */
+  gap: 15px; /* Jarak antar ikon dan teks disesuaikan */
+  background: #f5f7fa;
+  border-radius: 12px; /* Sudut melengkung */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bayangan halus */
+  padding: 20px; /* Padding lebih besar untuk ruang yang luas */
+  margin: 0;
+  transition: transform .3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 3. Icon */
+.stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px; /* Ukuran ikon disesuaikan menjadi persegi */
+  height: 80px;
+  overflow: hidden; /* Pastikan ikon tidak meluber */
+}
+
+.stat-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Pastikan ikon tidak dipotong */
+}
+
+/* 4. Text Container */
+.stat-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Teks mulai dari kiri */
+  text-align: left; /* Teks rata kiri */
+}
+
+/* 5. Teks */
+.stat-number {
+  font-size: 1.8rem; /* Ukuran font angka lebih besar */
+  font-weight: 700;
+  color: #6a1b9a; /* Warna ungu */
+  margin: 0 0 5px; /* Tambahkan margin bawah */
+  line-height: 1;
+}
+
+.stat-desc {
+  font-size: 0.85rem; /* Ukuran font deskripsi disesuaikan */
+  color: #555555;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* 5. Responsive */
+@media (max-width: 767px) { /* Sesuaikan breakpoint */
+  .stats-section { padding: 20px 0 10px; }
+  .stat-number { font-size: 1.5rem; }
+  .stat-icon { width: 60px; height: 60px; }
+  .stat-card { padding: 15px; flex-direction: column; gap: 10px; }
+  .stats-section .container { flex-direction: column; gap: 10px; }
+  .stat-desc { font-size: 0.8rem; }
+  .stat-content { align-items: center; text-align: center; }
+}

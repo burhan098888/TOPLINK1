@@ -1,0 +1,59 @@
+/* src/css/About.module.css */
+.aboutSection {
+  background-color: #162d57;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  padding: 100px 0;
+  color: #ffffff;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  font-family: 'Arial', sans-serif;
+  color: #ffffff; /* Warna teks "Tentang Kami" diubah menjadi putih */
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+  
+  .description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  
+  .aboutSection {
+    padding: 80px 0;
+  }
+}

@@ -1,0 +1,81 @@
+
+
+/* Menambahkan container untuk membatasi lebar konten */
+.info-section .container {
+  width: 100%;
+  max-width: 950px; /* Batas lebar maksimum */
+  margin: 0 auto;   /* Posisi otomatis ke tengah */
+  padding: 0 15px;  /* Jarak aman di sisi kiri dan kanan */
+}
+
+.info-section {
+  padding: 100px 0;
+  background-color: #FFFFFF; /* Latar belakang putih konsisten */
+}
+
+.info-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000; /* Warna teks hitam konsisten */
+  margin-bottom: 3rem;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem; /* Menambah jarak bawah dari carousel */
+}
+
+.carousel-controls .btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #C200C5;      /* Warna border ungu */
+  background: white;
+  color: #C200C5;                 /* Warna ikon ungu */
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(194, 0, 197, 0.2);
+}
+
+.carousel-controls .btn:hover {
+  background: #C200C5;            /* Latar hover ungu */
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(194, 0, 197, 0.3);
+}
+
+.carousel-controls .btn i {
+  font-size: 1.1rem;
+}
+
+.carousel {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.carousel-inner {
+  border-radius: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 767.98px) {
+  .info-section {
+    padding: 80px 0;
+  }
+  
+  .info-section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .carousel-controls {
+    justify-content: center;
+  }
+}

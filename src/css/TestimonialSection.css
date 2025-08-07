@@ -1,0 +1,199 @@
+ /* Container Utama Testimonial */
+ .testimonial-section {
+    background: linear-gradient(135deg, #fdf4ff 0%, #f3e8ff 100%);
+    padding: 60px 0;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+   }
+   
+  
+   /* Wrapper untuk membatasi lebar konten */
+   .testimonial-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+   }
+   
+  
+   /* Header */
+   .testimonial-header {
+    text-align: center;
+    margin-bottom: 60px;
+   }
+   
+  
+   .testimonial-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #9333ea; /* Warna ungu yang lebih tua */
+    margin: 0;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+   }
+   
+  
+   /* Kontainer slider */
+   .testimonial-slider {
+    position: relative;
+   }
+   
+  
+   /* Kontainer untuk kartu-kartu testimonial */
+   .testimonial-cards {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px; /* Ruang untuk scrollbar */
+   }
+   
+  
+   .testimonial-cards::-webkit-scrollbar {
+    height: 8px;
+   }
+   
+  
+   .testimonial-cards::-webkit-scrollbar-thumb {
+    background-color: #d946ef;
+    border-radius: 4px;
+   }
+   
+  
+   .testimonial-cards::-webkit-scrollbar-track {
+    background-color: #f3e8ff;
+    border-radius: 4px;
+   }
+   
+  
+   .testimonial-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    flex: 0 0 calc(33.333% - 20px); /* Menampilkan 3 kartu per slide */
+    scroll-snap-align: start;
+    transition: transform 0.3s ease-in-out;
+    border-top: 3px solid transparent; /* Untuk efek garis ungu */
+    position: relative;
+   }
+   
+  
+   /* Efek garis ungu di atas */
+   .testimonial-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    right: 50%;
+    height: 3px;
+    background: linear-gradient(90deg, #d946ef, #e879f9);
+    transition: left 0.3s ease-out, right 0.3s ease-out;
+   }
+   
+  
+   .testimonial-card:hover::before {
+    left: 0;
+    right: 0;
+   }
+   
+  
+   /* Rating bintang */
+   .testimonial-rating {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+   }
+   
+  
+   .star {
+    font-size: 1.2rem;
+    color: #f59e0b;
+   }
+   
+  
+   .star.empty {
+    color: #ddd;
+   }
+   
+  
+   /* Teks testimonial */
+   .testimonial-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #4b5563;
+    margin-bottom: 20px;
+    font-style: italic;
+   }
+   
+  
+   .testimonial-text::before {
+    content: '“';
+    font-size: 2rem;
+    color: #d946ef;
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    opacity: 0.4;
+    font-family: Georgia, serif;
+   }
+   
+  
+   /* Penulis testimonial */
+   .testimonial-author {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 0.9rem;
+    margin-top: auto;
+   }
+   
+  
+   /* Dots navigasi */
+   .testimonial-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+   }
+   
+  
+   .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: #d8b4fe;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+   }
+   
+  
+   .dot.active {
+    background-color: #9333ea;
+   }
+   
+  
+   .dot:hover {
+    background-color: #b388ff;
+   }
+   
+  
+   /* Media Queries */
+   @media (max-width: 768px) {
+    .testimonial-cards {
+    grid-template-columns: 1fr;
+    }
+    .testimonial-card {
+    flex: 0 0 100%;
+    }
+   }
+   
+  
+   @media (min-width: 769px) and (max-width: 1024px) {
+    .testimonial-card {
+    flex: 0 0 calc(50% - 20px);
+    }
+   }
+   

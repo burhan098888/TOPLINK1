@@ -1,0 +1,66 @@
+/* Wrapper untuk membatasi lebar konten */
+.container-950 {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Card Testimonial */
+.testimonial-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px; /* Menyesuaikan padding agar lebih besar */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-rating {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.star {
+    font-size: 20px;
+}
+
+.star.filled {
+    color: #f59e0b;
+}
+
+.star.empty {
+    color: #e5e7eb;
+}
+
+.testimonial-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #374151;
+    margin-bottom: 20px;
+    font-style: italic;
+    position: relative;
+    flex-grow: 1;
+}
+
+.testimonial-text::before {
+    content: '“';
+    font-size: 60px;
+    color: #d946ef;
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    opacity: 0.3;
+    font-family: Georgia, serif;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 18px;
+    margin-top: auto;
+}
